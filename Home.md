@@ -4,10 +4,10 @@ Hieronder staan snelkoppelingen naar desbetreffende fases uit de development lif
 
 [Analyseren](https://github.com/Siem-P/the-startup-responsive-interactieve-website/wiki/analyseren)
 
-Ontwerpen
+[Ontwerpen](https://github.com/Siem-P/the-startup-responsive-interactieve-website/wiki/ontwerpen)
 
-Bouwen
+[Bouwen](https://github.com/Siem-P/the-startup-responsive-interactieve-website/wiki/bouwen)
 
-Intergreren
+[Integreren](https://github.com/Siem-P/the-startup-responsive-interactieve-website/wiki/integreren)
 
-Testen
+[Testen](https://github.com/Siem-P/the-startup-responsive-interactieve-website/wiki/testen)
