@@ -5,14 +5,14 @@ Deze opdracht is begonnen met een uitleg op school. Daarna ben ik op het kantoor
 ## Contactgegevens
 
 Bedrijfsnaam: Grrr
-Prins Hendrikkade 21D
-1012 TL Amsterdam
+<br> Prins Hendrikkade 21D
+<br> 1012 TL Amsterdam
 
 Contactpersonen: Rolf Coppens (rolf@grrr.nl),
 Martijn Nieuwenhuizen (martijn.nieuwenhuizen@grrr.nl)
 
-Datum aanvraag: 09-01-2023
-Datum oplevering: 26-01-2023
+Datum aanvraag: 09-01-2023 
+<br> Datum oplevering: 26-01-2023
 
 ## Achtergrondinformatie
 **Korte introductie over GRRR:** <br>
@@ -50,3 +50,5 @@ huisstijl vinden. Deze zal dan ook gebruikt worden voor de nieuwe website.
 <br>
 Daarbij zal er ook een presentatie worden gegeven door elke student die ongeveer 10 
 minuten zal duren.
+
+# Planning & Trello
