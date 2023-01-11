@@ -51,4 +51,15 @@ huisstijl vinden. Deze zal dan ook gebruikt worden voor de nieuwe website.
 Daarbij zal er ook een presentatie worden gegeven door elke student die ongeveer 10 
 minuten zal duren.
 
+# Content
+In de briefing is er een wireframe meegeleverd. De wireframe (te zien bij fase 2 - Ontwerpen) is gevuld met veel tekst en een soort structuur van hoe de flow er uit zou kunnen zien. Aan het eind van de eerste week wordt er nog meer content geleverd vanuit **Grrr**. Hierin zal staan aangegeven wat voor soort kleuren en andere visuals ik kan gaan gebruiken.
+
 # Planning & Trello
+
+Ik heb mijn planning in Trello gezet. Ik gebruik deze methode best lang voor het in kaart brengen van deadlines. To-Do's maken is ook erg handig en werkt erg goed.
+
+Voor deze sprint heb ik een To-Do gemaakt voor het volgen van de Dev-lifecycle;
+
+![image](https://user-images.githubusercontent.com/64197688/211911653-4801db44-cc11-4f11-a289-3aa8dd9b31d3.png)
+![image](https://user-images.githubusercontent.com/64197688/211912228-6a7cbd32-33dd-4496-a884-6e0f7a8c9033.png)
+
