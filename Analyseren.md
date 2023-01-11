@@ -60,6 +60,7 @@ Ik heb mijn planning in Trello gezet. Ik gebruik deze methode best lang voor het
 
 Voor deze sprint heb ik een To-Do gemaakt voor het volgen van de Dev-lifecycle;
 
+Op deze screenshot
 ![image](https://user-images.githubusercontent.com/64197688/211911653-4801db44-cc11-4f11-a289-3aa8dd9b31d3.png)
 ![image](https://user-images.githubusercontent.com/64197688/211912228-6a7cbd32-33dd-4496-a884-6e0f7a8c9033.png)
 
